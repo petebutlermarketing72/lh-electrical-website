@@ -45,10 +45,10 @@ schema:
     "@type": "FAQPage"
     mainEntity:
       - "@type": "Question"
-        name: "My EICR has come back unsatisfactory — what now?"
+        name: "My EICR has come back unsatisfactory - what now?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "You've got 28 days to address any C1 or C2 codes. If we carried out the inspection, we'll quote the remedial work directly and re-issue a clean certificate once it's done. If another contractor did the original report, we can still help — we'll review the findings and price the work."
+          text: "You've got 28 days to address any C1 or C2 codes. If we carried out the inspection, we'll quote the remedial work directly and re-issue a clean certificate once it's done. If another contractor did the original report, we can still help - we'll review the findings and price the work."
       - "@type": "Question"
         name: "How often do I need an EICR?"
         acceptedAnswer:
@@ -58,7 +58,7 @@ schema:
         name: "Can you manage inspections across a whole portfolio?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "Yes — we regularly coordinate multi-property programmes for landlords and letting agents to keep scheduling and reporting consistent."
+          text: "Yes - we regularly coordinate multi-property programmes for landlords and letting agents to keep scheduling and reporting consistent."
 ---
 
 <section class="svc-hero">

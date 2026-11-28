@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: About LH Electrical | Electrician in Lewes, East Sussex
-description: Meet LH Electrical (South East) Ltd — a NAPIT-registered, MCS-certified electrical contractor based in Lewes with over 15 years' experience across East Sussex.
+description: Meet LH Electrical (South East) Ltd - a NAPIT-registered, MCS-certified electrical contractor based in Lewes with over 15 years' experience across East Sussex.
 permalink: /about/index.html
 ---
 

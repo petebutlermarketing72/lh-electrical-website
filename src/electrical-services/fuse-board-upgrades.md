@@ -1,6 +1,6 @@
 ---
-title: Fuse Board & Consumer Unit Upgrades | LH Electrical
-description: Consumer unit and fuse board upgrades across East Sussex. NAPIT-registered, modern boards fitted to current wiring regulations. Free no-obligation quote.
+title: Consumer Unit & Fuse Board Upgrades East Sussex | LH Electrical
+description: Consumer unit and fuse board upgrades in Lewes, Uckfield and across East Sussex. NAPIT-registered, fitted to current regulations. Free written quote.
 hideCtaBand: true
 schema:
   - "@context": "https://schema.org"
@@ -53,7 +53,7 @@ schema:
         name: "Will the power be off all day?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "Only for the duration of the switchover itself — usually a few hours in the middle of the job, which we'll schedule with you in advance."
+          text: "Only for the duration of the switchover itself - usually a few hours in the middle of the job, which we'll schedule with you in advance."
       - "@type": "Question"
         name: "Do I need a new consumer unit before getting an EV charger?"
         acceptedAnswer:

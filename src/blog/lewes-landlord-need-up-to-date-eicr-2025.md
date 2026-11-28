@@ -1,7 +1,7 @@
 ---
-title: "EICR Lewes: Electrical Safety Certificates for Landlords"
-heading: Why Every Lewes Landlord Needs an Up-to-Date EICR in 2025
-description: Landlords in Lewes must renew their EICR every 5 years. Stay compliant, protect tenants, and avoid fines with expert inspections from LH Electrical.
+title: "Landlord EICR Lewes: The 5-Year Rule Explained | LH Electrical"
+heading: Why Every Lewes Landlord Needs an Up-to-Date EICR
+description: Do you need an EICR for your Lewes rental? Landlords must renew every 5 years. What the rules say and how to book a NAPIT-registered inspection.
 date: 2025-07-27
 dateDisplay: 27 July 2025
 category: Landlord Certificates & EICR
@@ -12,7 +12,7 @@ imageAlt: Local electrician at work in East Sussex
 excerpt: Landlords across Lewes and East Sussex are legally required to renew their EICR every five years. Here’s what that means and how to stay compliant.
 ---
 
-<p><strong>Landlords across Lewes and East Sussex are legally required to renew their Electrical Installation Condition Reports (EICRs) every five years.</strong> At LH Electrical, we help ensure your property remains compliant, safe, and fully certified—avoiding unnecessary risks and costly penalties.</p>
+<p><strong>Landlords across Lewes and East Sussex are legally required to renew their Electrical Installation Condition Reports (EICRs) every five years.</strong> At LH Electrical, we help ensure your property remains compliant, safe, and fully certified - avoiding unnecessary risks and costly penalties.</p>
 
 <p>Whether you manage a single rental or multiple homes, keeping on top of your EICR renewals is a key part of your responsibility as a landlord.</p>
 
@@ -34,7 +34,7 @@ excerpt: Landlords across Lewes and East Sussex are legally required to renew th
 <p>A safe, well-maintained home is more attractive to tenants. Up-to-date certifications build trust, reduce complaints, and help retain good renters.</p>
 
 <h2>What Happens If Repairs Are Needed?</h2>
-<p>If an EICR flags urgent issues (coded C1 or C2), <strong>repairs must be completed within 28 days</strong>—or sooner if specified. Once fixed, you'll need written confirmation that the work has been carried out by a qualified electrician.</p>
+<p>If an EICR flags urgent issues (coded C1 or C2), <strong>repairs must be completed within 28 days</strong> - or sooner if specified. Once fixed, you'll need written confirmation that the work has been carried out by a qualified electrician.</p>
 <p>LH Electrical can handle both the inspection and any remedial work, saving you time and hassle.</p>
 
 <h2>Local &amp; Reliable EICR Testing in Lewes and Beyond</h2>

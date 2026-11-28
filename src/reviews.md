@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: Reviews | LH Electrical
-description: Read what customers across Lewes and East Sussex say about LH Electrical — verified Google reviews from real jobs.
+description: Read what customers across Lewes and East Sussex say about LH Electrical - verified Google reviews from real jobs.
 permalink: /reviews/index.html
 ---
 
@@ -49,7 +49,7 @@ permalink: /reviews/index.html
           </div>
         </div>
         <div class="rv-summary-body">
-          <p>Verified via Google Business Profile. We don't curate these &mdash; they're all there to read in full on Google.</p>
+          <p>Verified via Google Business Profile. We don't curate these - they're all there to read in full on Google.</p>
           <a class="reviews-link" href="{{ site.reviewLink }}" target="_blank" rel="noopener">Read All Reviews on Google &rarr;</a>
         </div>
       </div>

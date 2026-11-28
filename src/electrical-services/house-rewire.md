@@ -53,7 +53,7 @@ schema:
         name: "Can we stay in the house during the work?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "Often, yes — we plan room by room where possible. For some properties a phased approach works better than others; we'll be upfront about what's realistic for your home."
+          text: "Often, yes - we plan room by room where possible. For some properties a phased approach works better than others; we'll be upfront about what's realistic for your home."
       - "@type": "Question"
         name: "Will I need to redecorate afterwards?"
         acceptedAnswer:

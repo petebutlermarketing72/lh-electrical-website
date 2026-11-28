@@ -102,7 +102,7 @@ permalink: /contact/index.html
         <div>
           <label for="service">Type Of Enquiry</label>
           <select id="service" name="service">
-            <option value="">&mdash; Select &mdash;</option>
+            <option value="">- Select -</option>
             {% for s in site.services %}<option value="{{ s.label }}">{{ s.label }}</option>{% endfor %}
           </select>
         </div>

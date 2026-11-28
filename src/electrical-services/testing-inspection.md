@@ -1,6 +1,6 @@
 ---
-title: Electrical Testing & Inspection East Sussex | LH Electrical
-description: NAPIT-registered electrical testing and inspection across East Sussex — EICRs, PAT testing and pre-purchase inspections for homes and businesses.
+title: EICR & Electrical Testing Lewes & Uckfield | LH Electrical
+description: EICRs, PAT testing and electrical inspections in Lewes, Uckfield and across East Sussex for landlords, homes and businesses. NAPIT-registered. Free written quotes.
 hideCtaBand: true
 schema:
   - "@context": "https://schema.org"
@@ -48,7 +48,7 @@ schema:
         name: "How long does an EICR take?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "Typically 2 to 4 hours for a home, depending on size and the number of circuits. Commercial properties vary more — we'll give you a time estimate with the quote."
+          text: "Typically 2 to 4 hours for a home, depending on size and the number of circuits. Commercial properties vary more - we'll give you a time estimate with the quote."
       - "@type": "Question"
         name: "What do the codes on my report mean?"
         acceptedAnswer:
@@ -58,7 +58,7 @@ schema:
         name: "Do you carry out PAT testing alongside an EICR?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "Yes, we can combine both in the same visit for homes or businesses — just let us know when booking."
+          text: "Yes, we can combine both in the same visit for homes or businesses - just let us know when booking."
 ---
 
 <section class="svc-hero">

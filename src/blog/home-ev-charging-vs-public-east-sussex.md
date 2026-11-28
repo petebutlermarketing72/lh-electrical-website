@@ -14,10 +14,10 @@ excerpt: Is it cheaper to charge your EV at home or rely on public charging? Her
 
 <p>If you've recently switched to an electric vehicle in Lewes or East Sussex, you might be wondering whether it's cheaper to charge at home or rely on public charging points. At LH Electrical, we're local EV charger installation specialists. In this guide, we'll explain the real costs, outline local savings, and show how pairing your charger with solar panels can help you reduce running costs even further.</p>
 
-<p>At <strong>LH Electrical</strong>, we help homeowners across <strong>Lewes and East Sussex</strong> install affordable, reliable <strong>home EV chargers</strong>—making everyday driving cheaper, greener, and more convenient.</p>
+<p>At <strong>LH Electrical</strong>, we help homeowners across <strong>Lewes and East Sussex</strong> install affordable, reliable <strong>home EV chargers</strong> - making everyday driving cheaper, greener, and more convenient.</p>
 
 <h2>Public EV Charging Costs in East Sussex (2025)</h2>
-<p>Public charging is convenient for longer trips or if you're caught short, but it's rarely the most affordable option—especially in busy towns like Lewes, Seaford, or Uckfield. Typical 2025 rates:</p>
+<p>Public charging is convenient for longer trips or if you're caught short, but it's rarely the most affordable option - especially in busy towns like Lewes, Seaford, or Uckfield. Typical 2025 rates:</p>
 <p><strong>Here's what you might pay in 2025:</strong></p>
 <ul>
 <li><strong>Rapid chargers (50kW+):</strong> 60p–85p per kWh</li>
@@ -40,7 +40,7 @@ excerpt: Is it cheaper to charge your EV at home or rely on public charging? Her
 <table>
 <thead><tr><th>Scenario</th><th>Cost per Full Charge</th><th>Cost per 10,000 Miles</th><th>Annual Savings</th></tr></thead>
 <tbody>
-<tr><td>Public Charging</td><td>~£45</td><td>~£1,875</td><td>&mdash;</td></tr>
+<tr><td>Public Charging</td><td>~£45</td><td>~£1,875</td><td>-</td></tr>
 <tr><td>Home Charging</td><td>~£9</td><td>~£375</td><td>~£1,500</td></tr>
 </tbody>
 </table>
@@ -59,7 +59,7 @@ excerpt: Is it cheaper to charge your EV at home or rely on public charging? Her
 <li>Increase your home's value</li>
 <li>Qualify for additional grants and incentives</li>
 </ul>
-<p><strong>Solar panel installation is straightforward</strong> with minimal disruption—just ensure you use an MCS-certified installer for maximum benefit and eligibility.</p>
+<p><strong>Solar panel installation is straightforward</strong> with minimal disruption - just ensure you use an MCS-certified installer for maximum benefit and eligibility.</p>
 
 <h3>Bonus Benefits of Home Charging with LH Electrical</h3>
 <ul>

@@ -1,6 +1,6 @@
 ---
 title: Commercial Electrician In East Sussex | LH Electrical
-description: NAPIT-registered commercial electrician covering East Sussex — periodic inspections, fit-outs and three-phase work for local businesses. Free quote.
+description: NAPIT-registered commercial electrician covering East Sussex - periodic inspections, fit-outs and three-phase work for local businesses. Free quote.
 hideCtaBand: true
 schema:
   - "@context": "https://schema.org"
@@ -53,7 +53,7 @@ schema:
         name: "Can you work outside normal hours?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "Yes, where the job allows it — just let us know your constraints when you get in touch and we'll work around them."
+          text: "Yes, where the job allows it - just let us know your constraints when you get in touch and we'll work around them."
       - "@type": "Question"
         name: "Do you handle multi-site or portfolio work?"
         acceptedAnswer:

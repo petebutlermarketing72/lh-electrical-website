@@ -1,6 +1,6 @@
 ---
 title: Electrical Installations Lewes & East Sussex | LH Electrical
-description: NAPIT-registered electrical installations across East Sussex — new builds, renovations, extensions and commercial fit-outs, designed and certified to BS 7671.
+description: NAPIT-registered electrical installations across East Sussex - new builds, renovations, extensions and commercial fit-outs, designed and certified to BS 7671.
 hideCtaBand: true
 schema:
   - "@context": "https://schema.org"
@@ -48,7 +48,7 @@ schema:
         name: "Can you work alongside our builder or architect?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "Yes — we regularly coordinate first and second fix around other trades on renovation and new build projects."
+          text: "Yes - we regularly coordinate first and second fix around other trades on renovation and new build projects."
       - "@type": "Question"
         name: "Do you handle Building Control notification?"
         acceptedAnswer:
@@ -58,7 +58,7 @@ schema:
         name: "Can you quote from drawings before the site is ready?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "Often, yes — send over your plans and we'll give you a provisional quote, then confirm it once we've seen the site."
+          text: "Often, yes - send over your plans and we'll give you a provisional quote, then confirm it once we've seen the site."
 ---
 
 <section class="svc-hero">

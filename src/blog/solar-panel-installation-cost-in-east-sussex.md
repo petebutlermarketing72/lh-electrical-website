@@ -9,12 +9,12 @@ categorySlug: solar-panel-installation
 readTime: 5 min read
 image: /images/blog/installation-solar-panels-east-sussex.jpg
 imageAlt: Solar panel installation in East Sussex
-excerpt: With energy bills rising, more East Sussex homeowners are investing in solar. Here’s what to expect in 2025 — costs, grants, and savings insights.
+excerpt: With energy bills rising, more East Sussex homeowners are investing in solar. Here’s what to expect in 2025 - costs, grants, and savings insights.
 ---
 
 <p>Thinking about going solar? Wondering about the <strong>solar panel installation cost</strong> in East Sussex? You're not alone. With energy bills rising and incentives available, more homeowners in the region are investing in solar panels to save money and gain energy independence.</p>
 
-<p>Here's what to expect in 2025 — plus local costs, grants, and savings insights.</p>
+<p>Here's what to expect in 2025 - plus local costs, grants, and savings insights.</p>
 
 <h2>Average Solar Panel Installation Costs in East Sussex</h2>
 <p>The average cost of a <strong>solar PV system</strong> in East Sussex depends on the size of the system and whether you add a battery. Here's what you can expect:</p>
@@ -37,10 +37,10 @@ excerpt: With energy bills rising, more East Sussex homeowners are investing in 
 <li>Battery storage capacity</li>
 <li>Smart energy features (e.g. solar + EV charging integration)</li>
 </ul>
-<p>At LH Electrical, we tailor every system to the property — no off-the-shelf guesses.</p>
+<p>At LH Electrical, we tailor every system to the property - no off-the-shelf guesses.</p>
 
 <h3>Are There Any Solar Grants or Incentives in 2025?</h3>
-<p>Yes — while upfront grants have reduced, you can still benefit from:</p>
+<p>Yes - while upfront grants have reduced, you can still benefit from:</p>
 <ul>
 <li><strong>0% VAT on solar installations</strong> (until 2027)</li>
 <li>The <strong>Smart Export Guarantee (SEG)</strong> – get paid for excess electricity sent back to the grid</li>
@@ -48,11 +48,11 @@ excerpt: With energy bills rising, more East Sussex homeowners are investing in 
 </ul>
 
 <h3>How Long Does It Take to Break Even?</h3>
-<p>Most systems <strong>pay for themselves in 6 to 9 years</strong>, with some customers breaking even faster—especially if paired with EV charging or battery storage.</p>
+<p>Most systems <strong>pay for themselves in 6 to 9 years</strong>, with some customers breaking even faster - especially if paired with EV charging or battery storage.</p>
 <p>And because most panels last <strong>25+ years</strong>, that's <strong>15–20 years of free, clean energy</strong> after your system has paid for itself.</p>
 
 <h4>Is Solar Worth It in East Sussex?</h4>
-<p>Absolutely. Despite the British weather, East Sussex receives enough sunlight to make solar viable and valuable—especially with modern panel efficiency and smart systems.</p>
+<p>Absolutely. Despite the British weather, East Sussex receives enough sunlight to make solar viable and valuable - especially with modern panel efficiency and smart systems.</p>
 <p>Solar is ideal for:</p>
 <ul>
 <li>Homeowners with high energy use</li>
@@ -62,5 +62,5 @@ excerpt: With energy bills rising, more East Sussex homeowners are investing in 
 </ul>
 
 <h5>Want to See What It Would Cost for Your Home?</h5>
-<p>We'll design a bespoke system with full savings forecast, payback estimate and return-on-investment insights — no pressure, no jargon.</p>
+<p>We'll design a bespoke system with full savings forecast, payback estimate and return-on-investment insights - no pressure, no jargon.</p>
 <p><a href="/contact/">Get in touch for a free quote</a></p>

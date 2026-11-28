@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: Solar Panel Installation & Battery Storage | LH Electrical
-description: MCS-certified solar panel installation and battery storage across East Sussex — SEG-eligible systems for homes and businesses. Free no-obligation quote.
+description: MCS-certified solar panel installation and battery storage across East Sussex - SEG-eligible systems for homes and businesses. Free no-obligation quote.
 permalink: /solar-panels/index.html
 hideCtaBand: true
 schema:
@@ -55,7 +55,7 @@ schema:
         name: "Do I need battery storage as well as solar panels?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "Not necessarily — it depends on when you use most of your electricity. We'll talk through whether battery storage makes sense for your household or business before you commit."
+          text: "Not necessarily - it depends on when you use most of your electricity. We'll talk through whether battery storage makes sense for your household or business before you commit."
       - "@type": "Question"
         name: "Will solar panels work on my roof?"
         acceptedAnswer:

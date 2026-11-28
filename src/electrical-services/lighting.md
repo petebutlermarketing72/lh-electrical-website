@@ -1,6 +1,6 @@
 ---
-title: Lighting Design & Installation East Sussex | LH Electrical
-description: Indoor, outdoor and smart lighting design and installation across East Sussex. NAPIT-registered electricians, from LED upgrades to full smart lighting systems.
+title: Lighting Design & Installation, Sussex & South East | LH Electrical
+description: Indoor, outdoor and smart lighting design and installation for Sussex and the South East. NAPIT-registered electricians. Free written quotes.
 hideCtaBand: true
 schema:
   - "@context": "https://schema.org"
@@ -48,17 +48,17 @@ schema:
         name: "Do I need to choose a smart lighting brand before you quote?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "No — we'll talk through what you actually want to control (scenes, scheduling, voice control) and recommend a system that fits, rather than starting from a brand."
+          text: "No - we'll talk through what you actually want to control (scenes, scheduling, voice control) and recommend a system that fits, rather than starting from a brand."
       - "@type": "Question"
         name: "Can you install outdoor lighting on an existing circuit?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "Sometimes, but outdoor lighting usually needs its own weatherproof circuit — we'll confirm this during a quick survey."
+          text: "Sometimes, but outdoor lighting usually needs its own weatherproof circuit - we'll confirm this during a quick survey."
       - "@type": "Question"
         name: "How long does a lighting upgrade take?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "A straightforward room upgrade is usually a single day. Larger or smart-system installs depend on scope — we'll give you a timeline with the quote."
+          text: "A straightforward room upgrade is usually a single day. Larger or smart-system installs depend on scope - we'll give you a timeline with the quote."
 ---
 
 <section class="svc-hero">

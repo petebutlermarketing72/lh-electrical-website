@@ -1,6 +1,6 @@
 ---
 title: Electrical Maintenance Services East Sussex | LH Electrical
-description: NAPIT-registered electrical maintenance across East Sussex — fault finding, reactive repairs and scheduled testing for homes, landlords and businesses.
+description: NAPIT-registered electrical maintenance across East Sussex - fault finding, reactive repairs and scheduled testing for homes, landlords and businesses.
 hideCtaBand: true
 schema:
   - "@context": "https://schema.org"
@@ -53,12 +53,12 @@ schema:
         name: "Do you offer a maintenance contract?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "We can set up an ongoing arrangement for landlords and businesses managing multiple properties — get in touch and we'll talk through what makes sense for your portfolio."
+          text: "We can set up an ongoing arrangement for landlords and businesses managing multiple properties - get in touch and we'll talk through what makes sense for your portfolio."
       - "@type": "Question"
         name: "Can you fix issues found on an EICR?"
         acceptedAnswer:
           "@type": "Answer"
-          text: "Yes — if we carried out the inspection or you've had one done elsewhere, we can quote the remedial work and get it certified."
+          text: "Yes - if we carried out the inspection or you've had one done elsewhere, we can quote the remedial work and get it certified."
 ---
 
 <section class="svc-hero">
