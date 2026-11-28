@@ -1853,9 +1853,9 @@ form.contact-form input:focus, form.contact-form textarea:focus { border-color: 
 .blog-hero-photo-bg img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .blog-hero-photo-bg::after {
   content: ""; position: absolute; inset: 0;
-  /* No colour wash: the photo shows at full strength. Only a short, soft
-     shadow at the very top so the white nav text stays readable. */
-  background: linear-gradient(180deg, rgba(8,12,60,0.55) 0, rgba(8,12,60,0) 170px);
+  /* No colour wash: the photo shows at full strength. Only a black gradient
+     (30% at the top, fading out by 40% of the image height) so the white nav links stay readable. */
+  background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 40%);
 }
 .blog-hero-photo > .wrap { position: relative; z-index: 1; padding: 160px 24px 0; width: 100%; }
 .blog-hero-card {
