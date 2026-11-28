@@ -1905,6 +1905,9 @@ body:has(.blog-hero-photo) .site-header.is-scrolled .topbar { background: var(--
 .blog-hero-photo + .svc-included-band { padding-top: 150px; background: #fff; }
 /* On blog posts the page is white, so the sidebar boxes take the soft tint to stay lifted off it. */
 .blog-hero-photo + .svc-included-band .svc-info-card { background: var(--gray-bg); box-shadow: none; }
+/* Location pages: same treatment, set per page with class="svc-included-band is-white". */
+.svc-included-band.is-white { background: #fff; }
+.svc-included-band.is-white .svc-info-card { background: var(--gray-bg); box-shadow: none; }
 @media (max-width: 640px) {
   .blog-hero-photo + .svc-included-band { padding-top: 130px; }
 }

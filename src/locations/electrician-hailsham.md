@@ -36,7 +36,7 @@ hideCtaBand: true
   </div>
 </section>
 
-<section class="svc-included-band">
+<section class="svc-included-band is-white">
   <div class="wrap">
     <div class="svc-included-grid">
       <div class="svc-prose">
