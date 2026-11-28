@@ -49,14 +49,14 @@ hideCtaBand: true
             Services We Offer In Lewes
           </span>
           <ul class="svc-info-card-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Domestic Electrical Work &ndash; rewires, consumer units, lighting, sockets and more</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Landlord Services &ndash; EICRs, PAT testing, safety certificates and inspections</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Commercial Electrical Installations &ndash; for shops, offices, schools and hospitality</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> EV Charger Installation &ndash; Zappi, Pod Point, Wallbox and grant advice</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Lighting Design &amp; Installation &ndash; indoor, outdoor, smart and feature lighting</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Fuse Board Upgrades &ndash; modern, safe and fully certified</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Fault Finding &amp; Repairs &ndash; fast diagnostics and problem-solving</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Emergency Callouts &ndash; responsive support (subject to availability)</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Domestic Electrical Work - rewires, consumer units, lighting, sockets and more</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Landlord Services - EICRs, PAT testing, safety certificates and inspections</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Commercial Electrical Installations - for shops, offices, schools and hospitality</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> EV Charger Installation - Zappi, Pod Point, Wallbox and grant advice</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Lighting Design &amp; Installation - indoor, outdoor, smart and feature lighting</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Fuse Board Upgrades - modern, safe and fully certified</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Fault Finding &amp; Repairs - fast diagnostics and problem-solving</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Emergency Callouts - responsive support (subject to availability)</li>
           </ul>
         </div>
         <h2 class="svc-display">Local Team, <span class="tint">Based In Lewes.</span></h2>
@@ -73,7 +73,7 @@ hideCtaBand: true
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Building trusted, long-term relationships in our local community</li>
           </ul>
         </div>
-        <p>Whether you're planning a renovation, need a safety check, or want to install solar or EV charging &ndash; we're here to help.</p>
+        <p>Whether you're planning a renovation, need a safety check, or want to install solar or EV charging - we're here to help.</p>
         <p><strong>Planning work in Lewes?</strong> Our pricing guides cover the most common jobs: <a href="/cost-to-rewire-a-house-in-lewes/">the cost to rewire a house in Lewes</a>, <a href="/consumer-unit-replacement-cost-lewes/">consumer unit replacement costs in Lewes</a> and <a href="/lewes-landlord-need-up-to-date-eicr-2025/">EICR requirements for Lewes landlords</a>. Looking for something else? <a href="/">See all of our electrical services</a>.</p>
         <p><strong>Proudly serving all areas of Lewes and nearby:</strong> Wallands, South Malling, Winterbourne, Offham, Ringmer, Cooksbridge, Barcombe and Glynde.</p>
       </div>
@@ -98,7 +98,7 @@ hideCtaBand: true
       </details>
       <details>
         <summary>Do you work on period properties in the older parts of Lewes?</summary>
-        <p>Yes &ndash; older wiring is common across the town, and we survey first, then recommend the smallest sensible intervention rather than assuming a full rewire is needed.</p>
+        <p>Yes - older wiring is common across the town, and we survey first, then recommend the smallest sensible intervention rather than assuming a full rewire is needed.</p>
       </details>
     </div>
   </div>

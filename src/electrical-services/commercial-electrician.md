@@ -162,7 +162,7 @@ schema:
       </details>
       <details>
         <summary>Can you work outside normal hours?</summary>
-        <p>Yes, where the job allows it &ndash; just let us know your constraints when you get in touch and we'll work around them.</p>
+        <p>Yes, where the job allows it - just let us know your constraints when you get in touch and we'll work around them.</p>
       </details>
       <details>
         <summary>Do you handle multi-site or portfolio work?</summary>

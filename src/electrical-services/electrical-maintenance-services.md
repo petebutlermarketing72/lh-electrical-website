@@ -162,11 +162,11 @@ schema:
       </details>
       <details>
         <summary>Do you offer a maintenance contract?</summary>
-        <p>We can set up an ongoing arrangement for landlords and businesses managing multiple properties &ndash; get in touch and we'll talk through what makes sense for your portfolio.</p>
+        <p>We can set up an ongoing arrangement for landlords and businesses managing multiple properties - get in touch and we'll talk through what makes sense for your portfolio.</p>
       </details>
       <details>
         <summary>Can you fix issues found on an EICR?</summary>
-        <p>Yes &ndash; if we carried out the inspection or you've had one done elsewhere, we can quote the remedial work and get it certified.</p>
+        <p>Yes - if we carried out the inspection or you've had one done elsewhere, we can quote the remedial work and get it certified.</p>
       </details>
     </div>
   </div>

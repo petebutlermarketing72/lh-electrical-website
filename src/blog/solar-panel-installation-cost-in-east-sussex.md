@@ -22,9 +22,9 @@ excerpt: With energy bills rising, more East Sussex homeowners are investing in 
 <table>
 <thead><tr><th>System Size</th><th>Panels (approx.)</th><th>With Battery</th><th>Estimated Cost (incl. install)</th></tr></thead>
 <tbody>
-<tr><td>3 kW system</td><td>8–10 panels</td><td>No</td><td>£5,000 – £6,500</td></tr>
-<tr><td>4 kW system</td><td>10–12 panels</td><td>Yes (5kWh)</td><td>£8,500 – £10,000</td></tr>
-<tr><td>6 kW+ system</td><td>14+ panels</td><td>Yes (larger battery)</td><td>£12,000 – £15,000</td></tr>
+<tr><td>3 kW system</td><td>8-10 panels</td><td>No</td><td>£5,000 - £6,500</td></tr>
+<tr><td>4 kW system</td><td>10-12 panels</td><td>Yes (5kWh)</td><td>£8,500 - £10,000</td></tr>
+<tr><td>6 kW+ system</td><td>14+ panels</td><td>Yes (larger battery)</td><td>£12,000 - £15,000</td></tr>
 </tbody>
 </table>
 
@@ -43,13 +43,13 @@ excerpt: With energy bills rising, more East Sussex homeowners are investing in 
 <p>Yes - while upfront grants have reduced, you can still benefit from:</p>
 <ul>
 <li><strong>0% VAT on solar installations</strong> (until 2027)</li>
-<li>The <strong>Smart Export Guarantee (SEG)</strong> – get paid for excess electricity sent back to the grid</li>
+<li>The <strong>Smart Export Guarantee (SEG)</strong> - get paid for excess electricity sent back to the grid</li>
 <li>Potential local council incentives (varies by area)</li>
 </ul>
 
 <h3>How Long Does It Take to Break Even?</h3>
 <p>Most systems <strong>pay for themselves in 6 to 9 years</strong>, with some customers breaking even faster - especially if paired with EV charging or battery storage.</p>
-<p>And because most panels last <strong>25+ years</strong>, that's <strong>15–20 years of free, clean energy</strong> after your system has paid for itself.</p>
+<p>And because most panels last <strong>25+ years</strong>, that's <strong>15-20 years of free, clean energy</strong> after your system has paid for itself.</p>
 
 <h4>Is Solar Worth It in East Sussex?</h4>
 <p>Absolutely. Despite the British weather, East Sussex receives enough sunlight to make solar viable and valuable - especially with modern panel efficiency and smart systems.</p>

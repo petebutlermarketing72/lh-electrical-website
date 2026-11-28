@@ -80,12 +80,12 @@ module.exports = function (eleventyConfig) {
       <li class="feature-item reveal reveal-delay-3">
         <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-11a7 7 0 1114 0c0 4.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.3"/></svg></div>
         <h3>Local East Sussex Experts</h3>
-        <p>Based in Lewes and working across East Sussex &ndash; we know the area and its properties well.</p>
+        <p>Based in Lewes and working across East Sussex - we know the area and its properties well.</p>
       </li>
       <li class="feature-item reveal reveal-delay-4">
         <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 12l-8.6 8.6a2 2 0 01-2.8 0l-6.2-6.2a2 2 0 010-2.8L11.6 3H20a1 1 0 011 1v8z"/><circle cx="15.5" cy="8.5" r="1.5"/></svg></div>
         <h3>Transparent Pricing</h3>
-        <p>Fixed written quotes agreed before we start &ndash; no hidden costs or surprises on the invoice.</p>
+        <p>Fixed written quotes agreed before we start - no hidden costs or surprises on the invoice.</p>
       </li>
       <li class="feature-item reveal reveal-delay-5">
         <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .9-5.2 4.9 1.4 6.9L12 17.8 5.8 21.2l1.4-6.9L2 9.4l7-.9L12 2z"/></svg></div>
@@ -131,11 +131,11 @@ module.exports = function (eleventyConfig) {
         <cite>Colin Wibley</cite>
       </blockquote>
       <blockquote class="review-quote reveal reveal-delay-2">
-        <p><strong>All round excellence</strong> &ndash; Great service, Luke Hartery is prompt, keeps to his timetable, his work is excellent and he left my house clean and tidy. All for a very reasonable fee. I would always go to LH Electrics first and wholeheartedly recommend him.</p>
+        <p><strong>All round excellence</strong> - Great service, Luke Hartery is prompt, keeps to his timetable, his work is excellent and he left my house clean and tidy. All for a very reasonable fee. I would always go to LH Electrics first and wholeheartedly recommend him.</p>
         <cite>Jean Gould</cite>
       </blockquote>
       <blockquote class="review-quote reveal reveal-delay-3">
-        <p><strong>Brilliant firm to deal with</strong> &ndash; Always answer your emails promptly. Come when they say. Always polite and friendly. I could recommend them to anybody.</p>
+        <p><strong>Brilliant firm to deal with</strong> - Always answer your emails promptly. Come when they say. Always polite and friendly. I could recommend them to anybody.</p>
         <cite>Miss E Tattam</cite>
       </blockquote>
     </div>
@@ -145,7 +145,7 @@ module.exports = function (eleventyConfig) {
   });
 
   eleventyConfig.addShortcode("areaMap", function (heading, intro) {
-    const h = heading || "Based in Lewes &ndash; Serving East Sussex";
+    const h = heading || "Based in Lewes - Serving East Sussex";
     const p = intro || "We regularly work with homeowners, landlords and businesses in Lewes, Brighton, Uckfield, Ringmer, Seaford, Eastbourne, and across East Sussex.";
     return `<section class="section section-alt">
   <div class="wrap">
@@ -221,7 +221,7 @@ module.exports = function (eleventyConfig) {
       <li class="svc-step reveal reveal-delay-2">
         <div class="svc-step-num">2</div>
         <h3>Fixed Written Quote</h3>
-        <p>One clear price agreed before any work starts &ndash; no hidden extras.</p>
+        <p>One clear price agreed before any work starts - no hidden extras.</p>
       </li>
       <li class="svc-step reveal reveal-delay-3">
         <div class="svc-step-num">3</div>
@@ -277,7 +277,7 @@ module.exports = function (eleventyConfig) {
   });
 
   eleventyConfig.addShortcode("svcLocation", function (heading, intro) {
-    const h = heading || "Based in Lewes &ndash; Serving East Sussex";
+    const h = heading || "Based in Lewes - Serving East Sussex";
     const p = intro || "We regularly work with homeowners, landlords and businesses in Lewes, Brighton, Uckfield, Ringmer, Seaford, Eastbourne, and across East Sussex.";
     return `<section class="svc-light svc-pad">
   <div class="wrap">

@@ -158,7 +158,7 @@ schema:
     <div class="svc-faq">
       <details open>
         <summary>Do you provide a fixed quote before starting?</summary>
-        <p>Yes. We survey the job first, then give you a fixed written quote &ndash; no surprises on the invoice.</p>
+        <p>Yes. We survey the job first, then give you a fixed written quote - no surprises on the invoice.</p>
       </details>
       <details>
         <summary>Can you work around us while we&rsquo;re still living in the house?</summary>
@@ -166,7 +166,7 @@ schema:
       </details>
       <details>
         <summary>Do I get a certificate for the work?</summary>
-        <p>Yes &ndash; for any notifiable work, you&rsquo;ll receive the relevant certification once it&rsquo;s complete and registered.</p>
+        <p>Yes - for any notifiable work, you&rsquo;ll receive the relevant certification once it&rsquo;s complete and registered.</p>
       </details>
     </div>
   </div>

@@ -162,7 +162,7 @@ schema:
       </details>
       <details>
         <summary>Can we stay in the house during the work?</summary>
-        <p>Often, yes &ndash; we plan room by room where possible. For some properties a phased approach works better than others; we'll be upfront about what's realistic for your home.</p>
+        <p>Often, yes - we plan room by room where possible. For some properties a phased approach works better than others; we'll be upfront about what's realistic for your home.</p>
       </details>
       <details>
         <summary>Will I need to redecorate afterwards?</summary>

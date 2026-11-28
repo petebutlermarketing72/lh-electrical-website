@@ -159,7 +159,7 @@ schema:
       </details>
       <details>
         <summary>Can you install outdoor lighting on an existing circuit?</summary>
-        <p>Sometimes, but outdoor lighting usually needs its own weatherproof circuit &ndash; we confirm this during a quick survey.</p>
+        <p>Sometimes, but outdoor lighting usually needs its own weatherproof circuit - we confirm this during a quick survey.</p>
       </details>
       <details>
         <summary>What is the difference between PIR and dusk-to-dawn security lights?</summary>

@@ -10,7 +10,7 @@ hideCtaBand: true
   <div class="wrap" style="max-width:820px;">
     <h1 class="svc-display">Privacy <span class="tint">Policy.</span></h1>
     <p>Our Privacy Policy is in compliance with the 2018 General Data Protection Regulation of the European Union.</p>
-    <p>LH Electrical (South East) Ltd, <a href="{{ site.domain }}">{{ site.domain }}</a> (the Site) &ndash; this page informs you of our policies regarding the collection, use and disclosure of personal information we receive from users of the Site. We use your personal information only for providing and improving the Site. By using the Site, you agree to the collection and use of information in accordance with this policy.</p>
+    <p>LH Electrical (South East) Ltd, <a href="{{ site.domain }}">{{ site.domain }}</a> (the Site) - this page informs you of our policies regarding the collection, use and disclosure of personal information we receive from users of the Site. We use your personal information only for providing and improving the Site. By using the Site, you agree to the collection and use of information in accordance with this policy.</p>
 
     <h2>Copyright Notice</h2>
     <p>Any redistribution or reproduction of part or all of the contents of this website, in any form, is prohibited. You may not, except with our express written permission, distribute or commercially exploit the content, nor transmit it or store it in any other website or other form of electronic retrieval system.</p>

@@ -153,8 +153,8 @@ schema:
     </div>
     <div class="svc-faq">
       <details open>
-        <summary>My EICR has come back unsatisfactory &ndash; what now?</summary>
-        <p>You've got 28 days to address any C1 or C2 codes. If we carried out the inspection, we'll quote the remedial work directly and re-issue a clean certificate once it's done. If another contractor did the original report, we can still help &ndash; we'll review the findings and price the work.</p>
+        <summary>My EICR has come back unsatisfactory - what now?</summary>
+        <p>You've got 28 days to address any C1 or C2 codes. If we carried out the inspection, we'll quote the remedial work directly and re-issue a clean certificate once it's done. If another contractor did the original report, we can still help - we'll review the findings and price the work.</p>
       </details>
       <details>
         <summary>How often do I need an EICR?</summary>
@@ -162,7 +162,7 @@ schema:
       </details>
       <details>
         <summary>Can you manage inspections across a whole portfolio?</summary>
-        <p>Yes &ndash; we regularly coordinate multi-property programmes for landlords and letting agents to keep scheduling and reporting consistent.</p>
+        <p>Yes - we regularly coordinate multi-property programmes for landlords and letting agents to keep scheduling and reporting consistent.</p>
       </details>
     </div>
   </div>

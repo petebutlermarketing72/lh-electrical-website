@@ -105,7 +105,7 @@ schema:
     <div class="svc-included-grid">
       <div>
         <h2 class="svc-display svc-h2">What&rsquo;s Included</h2>
-        <p class="svc-lede">As MCS-certified installers, we design and fit bespoke solar systems for homes, businesses and new builds &ndash; every system independently verified to qualify for schemes like the Smart Export Guarantee.</p>
+        <p class="svc-lede">As MCS-certified installers, we design and fit bespoke solar systems for homes, businesses and new builds - every system independently verified to qualify for schemes like the Smart Export Guarantee.</p>
         <ul class="svc-check-grid">
           <li class="svc-check-item">
             <span class="svc-check-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg></span>
@@ -169,7 +169,7 @@ schema:
       </details>
       <details>
         <summary>Do I need battery storage as well as solar panels?</summary>
-        <p>Not necessarily &ndash; it depends on when you use most of your electricity. We'll talk through whether battery storage makes sense for your household or business before you commit.</p>
+        <p>Not necessarily - it depends on when you use most of your electricity. We'll talk through whether battery storage makes sense for your household or business before you commit.</p>
       </details>
       <details>
         <summary>Will solar panels work on my roof?</summary>

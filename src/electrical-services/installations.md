@@ -103,7 +103,7 @@ schema:
     <div class="svc-included-grid">
       <div>
         <h2 class="svc-display svc-h2">What&rsquo;s Included</h2>
-        <p class="svc-lede">Whether it's a new build, a full renovation, or an extension that needs wiring from scratch, we take on the whole job &ndash; design through to final testing.</p>
+        <p class="svc-lede">Whether it's a new build, a full renovation, or an extension that needs wiring from scratch, we take on the whole job - design through to final testing.</p>
         <ul class="svc-check-grid">
           <li class="svc-check-item">
             <span class="svc-check-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg></span>
@@ -158,7 +158,7 @@ schema:
     <div class="svc-faq">
       <details open>
         <summary>Can you work alongside our builder or architect?</summary>
-        <p>Yes &ndash; we regularly coordinate first and second fix around other trades on renovation and new build projects.</p>
+        <p>Yes - we regularly coordinate first and second fix around other trades on renovation and new build projects.</p>
       </details>
       <details>
         <summary>Do you handle Building Control notification?</summary>
@@ -166,7 +166,7 @@ schema:
       </details>
       <details>
         <summary>Can you quote from drawings before the site is ready?</summary>
-        <p>Often, yes &ndash; send over your plans and we'll give you a provisional quote, then confirm it once we've seen the site.</p>
+        <p>Often, yes - send over your plans and we'll give you a provisional quote, then confirm it once we've seen the site.</p>
       </details>
     </div>
   </div>

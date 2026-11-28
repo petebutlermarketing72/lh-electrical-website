@@ -105,7 +105,7 @@ schema:
     <div class="svc-included-grid">
       <div>
         <h2 class="svc-display svc-h2">What&rsquo;s Included</h2>
-        <p class="svc-lede">As MCS-certified installers, we supply and fit EV chargers for homeowners, landlords and businesses &ndash; every system compliant, future-ready and installed with care.</p>
+        <p class="svc-lede">As MCS-certified installers, we supply and fit EV chargers for homeowners, landlords and businesses - every system compliant, future-ready and installed with care.</p>
         <ul class="svc-check-grid">
           <li class="svc-check-item">
             <span class="svc-check-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg></span>

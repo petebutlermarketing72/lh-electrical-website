@@ -41,7 +41,7 @@ hideCtaBand: true
     <div class="svc-included-grid">
       <div class="svc-prose">
         <h2 class="svc-display">Safe, Certified Electrical <span class="tint">Work in Seaford.</span></h2>
-        <p>We're proud to support the local community in Seaford with expert electrical services, including installations, lighting, landlord EICRs, and EV charging. Every job is carried out by qualified electricians who take pride in their work &ndash; no shortcuts, no mess, no stress.</p>
+        <p>We're proud to support the local community in Seaford with expert electrical services, including installations, lighting, landlord EICRs, and EV charging. Every job is carried out by qualified electricians who take pride in their work - no shortcuts, no mess, no stress.</p>
         <p>Whether you're modernising a property in Bishopstone, working on a new build in Chyngton, or managing rental properties in town, we'll make sure your electrics are safe, compliant, and future-proof.</p>
         <div class="svc-info-card">
           <span class="svc-info-card-eyebrow">
@@ -60,7 +60,7 @@ hideCtaBand: true
           </ul>
         </div>
         <h2 class="svc-display">Local, Qualified &amp; <span class="tint">Ready to Help.</span></h2>
-        <p>We've built a reputation across East Sussex for providing honest, reliable electrical work &ndash; and Seaford is no exception. We're trusted by homeowners, landlords, letting agents and local businesses alike.</p>
+        <p>We've built a reputation across East Sussex for providing honest, reliable electrical work - and Seaford is no exception. We're trusted by homeowners, landlords, letting agents and local businesses alike.</p>
         <p>Need a quote or just some friendly advice? Get in touch and we'll talk it through.</p>
       </div>
       <div class="svc-included-sidebar">
@@ -80,11 +80,11 @@ hideCtaBand: true
     <div class="svc-faq">
       <details open>
         <summary>Do you work in Bishopstone and Chyngton as well as Seaford itself?</summary>
-        <p>Yes &ndash; we cover Seaford town along with Bishopstone, Chyngton and the surrounding area.</p>
+        <p>Yes - we cover Seaford town along with Bishopstone, Chyngton and the surrounding area.</p>
       </details>
       <details>
         <summary>Can you provide an EICR for a rental property in Seaford?</summary>
-        <p>Yes, landlord EICRs are a regular part of our work in Seaford &ndash; we'll give you a clear classification and a written report you can hand straight to your letting agent.</p>
+        <p>Yes, landlord EICRs are a regular part of our work in Seaford - we'll give you a clear classification and a written report you can hand straight to your letting agent.</p>
       </details>
     </div>
   </div>

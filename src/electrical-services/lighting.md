@@ -158,15 +158,15 @@ schema:
     <div class="svc-faq">
       <details open>
         <summary>Do I need to choose a smart lighting brand before you quote?</summary>
-        <p>No &ndash; we'll talk through what you actually want to control (scenes, scheduling, voice control) and recommend a system that fits, rather than starting from a brand.</p>
+        <p>No - we'll talk through what you actually want to control (scenes, scheduling, voice control) and recommend a system that fits, rather than starting from a brand.</p>
       </details>
       <details>
         <summary>Can you install outdoor lighting on an existing circuit?</summary>
-        <p>Sometimes, but outdoor lighting usually needs its own weatherproof circuit &ndash; we'll confirm this during a quick survey.</p>
+        <p>Sometimes, but outdoor lighting usually needs its own weatherproof circuit - we'll confirm this during a quick survey.</p>
       </details>
       <details>
         <summary>How long does a lighting upgrade take?</summary>
-        <p>A straightforward room upgrade is usually a single day. Larger or smart-system installs depend on scope &ndash; we'll give you a timeline with the quote.</p>
+        <p>A straightforward room upgrade is usually a single day. Larger or smart-system installs depend on scope - we'll give you a timeline with the quote.</p>
       </details>
     </div>
   </div>

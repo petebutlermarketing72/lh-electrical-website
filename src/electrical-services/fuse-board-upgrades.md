@@ -162,7 +162,7 @@ schema:
       </details>
       <details>
         <summary>Will the power be off all day?</summary>
-        <p>Only for the duration of the switchover itself &ndash; usually a few hours in the middle of the job, which we'll schedule with you in advance.</p>
+        <p>Only for the duration of the switchover itself - usually a few hours in the middle of the job, which we'll schedule with you in advance.</p>
       </details>
       <details>
         <summary>Do I need a new consumer unit before getting an EV charger?</summary>

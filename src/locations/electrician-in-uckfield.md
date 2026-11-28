@@ -59,18 +59,18 @@ hideCtaBand: true
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Lighting installation (LED, smart &amp; security)</li>
           </ul>
         </div>
-        <h2 class="svc-display">Local Knowledge &ndash; <span class="tint">Uckfield &amp; The Surrounding Area.</span></h2>
+        <h2 class="svc-display">Local Knowledge - <span class="tint">Uckfield &amp; The Surrounding Area.</span></h2>
         <p>Uckfield is a market town of considerable size and variety. The older streets around the High Street and Framfield Road feature terraced and Victorian-era properties, many of which were last rewired decades ago. Consumer unit upgrades and EICR inspections are common requests from homeowners in these areas who are renovating or preparing to sell.</p>
-        <p>The town's newer residential developments &ndash; including those on the eastern and northern fringes &ndash; tend to have more modern wiring but often request EV charging installation, smart lighting, and additional circuits for home offices and outbuildings as homeowners personalise their new properties.</p>
+        <p>The town's newer residential developments - including those on the eastern and northern fringes - tend to have more modern wiring but often request EV charging installation, smart lighting, and additional circuits for home offices and outbuildings as homeowners personalise their new properties.</p>
         <p>On the commercial side, Uckfield's Bellbrook Industrial Estate and the retail units along the town centre are active areas for periodic electrical inspections and commercial installation work. We provide competitive quotes for property managers and letting agents managing multiple units.</p>
-        <p>Uckfield also sits close to the Ashdown Forest, meaning a number of rural and semi-rural properties fall within our service area &ndash; including farm buildings, converted barns, and large detached homes that often require more complex electrical solutions.</p>
+        <p>Uckfield also sits close to the Ashdown Forest, meaning a number of rural and semi-rural properties fall within our service area - including farm buildings, converted barns, and large detached homes that often require more complex electrical solutions.</p>
         <div class="svc-info-card">
           <span class="svc-info-card-eyebrow">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.86L12 17.77 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
             Why Uckfield Chooses LH Electrical
           </span>
           <ul class="svc-info-card-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> NAPIT registered and Part P compliant &ndash; a completion certificate for your records</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> NAPIT registered and Part P compliant - a completion certificate for your records</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> MCS certified for EV charger and solar electrical work</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> 15+ years serving Uckfield and the wider Lewes district</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> 5-star Google reviews for clear communication and tidy workmanship</li>
@@ -94,19 +94,19 @@ hideCtaBand: true
     <div class="svc-faq">
       <details open>
         <summary>Is LH Electrical able to provide an urgent same-day callout in Uckfield?</summary>
-        <p>We are based in Lewes, approximately 9 miles from Uckfield town centre, making response times fast. For urgent work &ndash; such as a tripped consumer unit, failed circuit, or electrical fault &ndash; same-day attendance is often possible. Please call directly to discuss availability.</p>
+        <p>We are based in Lewes, approximately 9 miles from Uckfield town centre, making response times fast. For urgent work - such as a tripped consumer unit, failed circuit, or electrical fault - same-day attendance is often possible. Please call directly to discuss availability.</p>
       </details>
       <details>
         <summary>What does an EICR cost in Uckfield and how long does it take?</summary>
         <p>The cost of an EICR depends on the size of the property and the number of circuits. For a typical 3-bedroom home, an EICR takes around 3 to 4 hours and is priced competitively. Landlords with multiple properties are welcome to ask about multi-property rates. All EICRs are carried out to the 18th Edition Wiring Regulations and include a written report with a clear satisfactory or unsatisfactory classification.</p>
       </details>
       <details>
-        <summary>I'm having an extension built in Uckfield &ndash; do I need a separate electrician?</summary>
+        <summary>I'm having an extension built in Uckfield - do I need a separate electrician?</summary>
         <p>You need a Part P-registered electrician to carry out and certify the electrical work in any new extension. We work regularly alongside builders and developers in the Uckfield area, handling first and second fix electrical work, and issuing the relevant building regulation certificates on completion.</p>
       </details>
       <details>
         <summary>Does LH Electrical install three-phase supplies for commercial premises in Uckfield?</summary>
-        <p>Yes. For businesses requiring three-phase power &ndash; common in manufacturing, food production, and certain commercial applications &ndash; we can carry out an assessment and quote for the supply upgrade and installation. This work is coordinated with the network operator (UKPN) as required.</p>
+        <p>Yes. For businesses requiring three-phase power - common in manufacturing, food production, and certain commercial applications - we can carry out an assessment and quote for the supply upgrade and installation. This work is coordinated with the network operator (UKPN) as required.</p>
       </details>
     </div>
   </div>

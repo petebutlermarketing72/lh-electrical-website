@@ -154,7 +154,7 @@ schema:
     <div class="svc-faq">
       <details open>
         <summary>How long does an EICR take?</summary>
-        <p>Typically 2 to 4 hours for a home, depending on size and the number of circuits. Commercial properties vary more &ndash; we'll give you a time estimate with the quote.</p>
+        <p>Typically 2 to 4 hours for a home, depending on size and the number of circuits. Commercial properties vary more - we'll give you a time estimate with the quote.</p>
       </details>
       <details>
         <summary>What do the codes on my report mean?</summary>
@@ -162,7 +162,7 @@ schema:
       </details>
       <details>
         <summary>Do you carry out PAT testing alongside an EICR?</summary>
-        <p>Yes, we can combine both in the same visit for homes or businesses &ndash; just let us know when booking.</p>
+        <p>Yes, we can combine both in the same visit for homes or businesses - just let us know when booking.</p>
       </details>
     </div>
   </div>

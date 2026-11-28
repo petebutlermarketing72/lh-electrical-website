@@ -42,7 +42,7 @@ hideCtaBand: true
       <div class="svc-prose">
         <h2 class="svc-display">Landlord Electrical <span class="tint">Compliance In Hailsham.</span></h2>
         <p>Hailsham has one of the largest private rental markets in the Lewes district, and a sizeable share of our work in the town comes from landlords and letting agents who need EICRs done on time and without drama. We've been working across Hailsham for over 15 years, with the rest of our work covering homeowners, renovations, and the commercial units around Ropemaker Park.</p>
-        <p>Since 2020, private landlords in England have been legally required to hold a current EICR &ndash; every five years, or at change of tenancy. Penalties for getting it wrong are real (up to &pound;30,000), but the bigger frustration we hear from landlords is patchy quality of reports. We provide an EICR that's actually useful: a clear classification, a written report you can hand to your letting agent, and, where remedial work is needed, a fixed quote to bring the property up to standard without spinning out the timeline. For portfolio landlords and letting agents, we'll coordinate inspections across multiple Hailsham properties to keep void periods short.</p>
+        <p>Since 2020, private landlords in England have been legally required to hold a current EICR - every five years, or at change of tenancy. Penalties for getting it wrong are real (up to &pound;30,000), but the bigger frustration we hear from landlords is patchy quality of reports. We provide an EICR that's actually useful: a clear classification, a written report you can hand to your letting agent, and, where remedial work is needed, a fixed quote to bring the property up to standard without spinning out the timeline. For portfolio landlords and letting agents, we'll coordinate inspections across multiple Hailsham properties to keep void periods short.</p>
         <h2 class="svc-display">The Other Side Of <span class="tint">Hailsham Work.</span></h2>
         <p>Outside the rental market, the town's housing mix keeps things varied. Victorian and Edwardian properties around Market Square and George Street usually need consumer unit upgrades or partial rewires once renovation begins. The newer estates off Diplocks Way and Ersham Road tend to want EV chargers, smart lighting, and circuits for home offices and outbuildings. We're NAPIT-registered and MCS-certified for EV and solar, and you'll receive the certificates you need for sales, insurance, and Building Regulations.</p>
         <div class="svc-info-card">
@@ -55,7 +55,7 @@ hideCtaBand: true
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Consumer unit and fuse board upgrades</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Full and partial rewires</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> EV charger installation (MCS-certified)</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Solar PV and battery &ndash; electrical work</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Solar PV and battery - electrical work</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> New circuits, sockets, and smart lighting</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5L9.5 18L20 6"/></svg> Commercial inspections and fit-outs around Ropemaker Park</li>
           </ul>
@@ -77,12 +77,12 @@ hideCtaBand: true
     </div>
     <div class="svc-faq">
       <details open>
-        <summary>My EICR has come back unsatisfactory &ndash; what now?</summary>
-        <p>You've got 28 days to address any C1 or C2 codes. If we carried out the inspection, we'll quote the remedial work directly, complete it inside the window, and re-issue a clean certificate. If the original report came from another contractor, we can still help &ndash; we'll review the findings and price the work to bring the property up to compliance.</p>
+        <summary>My EICR has come back unsatisfactory - what now?</summary>
+        <p>You've got 28 days to address any C1 or C2 codes. If we carried out the inspection, we'll quote the remedial work directly, complete it inside the window, and re-issue a clean certificate. If the original report came from another contractor, we can still help - we'll review the findings and price the work to bring the property up to compliance.</p>
       </details>
       <details>
         <summary>Can you handle a whole portfolio at once?</summary>
-        <p>Yes. We work with several letting agents across Hailsham and the surrounding area. Multi-property programmes are easier when they're booked together &ndash; better access scheduling, consistent reporting, and fewer void-period delays.</p>
+        <p>Yes. We work with several letting agents across Hailsham and the surrounding area. Multi-property programmes are easier when they're booked together - better access scheduling, consistent reporting, and fewer void-period delays.</p>
       </details>
       <details>
         <summary>We're a small commercial unit at Ropemaker Park. What do you charge for a periodic inspection?</summary>

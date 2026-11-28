@@ -27,7 +27,7 @@ excerpt: If your solar system is MCS certified, you may be adding significant va
 <p>In towns like <strong>Lewes, Seaford, and Uckfield</strong>, energy-efficient homes with improved EPCs stand out in the local market.</p>
 
 <h3>Unlocks Financial Incentives</h3>
-<p>MCS certification is required to access the <strong>Smart Export Guarantee (SEG)</strong> - a scheme that pays homeowners for unused energy fed back to the grid. That could mean an extra <strong>£300–£360 per year</strong> in value for a potential buyer.</p>
+<p>MCS certification is required to access the <strong>Smart Export Guarantee (SEG)</strong> - a scheme that pays homeowners for unused energy fed back to the grid. That could mean an extra <strong>£300-£360 per year</strong> in value for a potential buyer.</p>
 
 <h3>Adds Trust and Protection for Buyers</h3>
 <p>Certified systems offer:</p>

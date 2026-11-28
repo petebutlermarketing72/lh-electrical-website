@@ -18,14 +18,14 @@ permalink: /contact/index.html
   <div class="svc-marquee-track">
     <div class="svc-marquee-group">
       <span class="svc-marquee-item">01273 443324</span>
-      <span class="svc-marquee-item">Mon&ndash;Fri 08:00&ndash;17:00</span>
+      <span class="svc-marquee-item">Mon-Fri 08:00-17:00</span>
       <span class="svc-marquee-item">Free Written Quotes</span>
       <span class="svc-marquee-item">Fast Response Times</span>
       <span class="svc-marquee-item">Lewes, East Sussex</span>
     </div>
     <div class="svc-marquee-group">
       <span class="svc-marquee-item">01273 443324</span>
-      <span class="svc-marquee-item">Mon&ndash;Fri 08:00&ndash;17:00</span>
+      <span class="svc-marquee-item">Mon-Fri 08:00-17:00</span>
       <span class="svc-marquee-item">Free Written Quotes</span>
       <span class="svc-marquee-item">Fast Response Times</span>
       <span class="svc-marquee-item">Lewes, East Sussex</span>
@@ -63,12 +63,12 @@ permalink: /contact/index.html
         <div style="flex:1;">
           <h3>Opening Hours</h3>
           <ul class="contact-hours">
-            <li><span>Monday</span><span>08:00 &ndash; 17:00</span></li>
-            <li><span>Tuesday</span><span>08:00 &ndash; 17:00</span></li>
-            <li><span>Wednesday</span><span>08:00 &ndash; 17:00</span></li>
-            <li><span>Thursday</span><span>08:00 &ndash; 17:00</span></li>
-            <li><span>Friday</span><span>08:00 &ndash; 17:00</span></li>
-            <li class="is-closed"><span>Sat &ndash; Sun</span><span>Closed</span></li>
+            <li><span>Monday</span><span>08:00 - 17:00</span></li>
+            <li><span>Tuesday</span><span>08:00 - 17:00</span></li>
+            <li><span>Wednesday</span><span>08:00 - 17:00</span></li>
+            <li><span>Thursday</span><span>08:00 - 17:00</span></li>
+            <li><span>Friday</span><span>08:00 - 17:00</span></li>
+            <li class="is-closed"><span>Sat - Sun</span><span>Closed</span></li>
           </ul>
         </div>
       </div>
@@ -121,7 +121,7 @@ permalink: /contact/index.html
   <div class="wrap svc-center">
     <span class="svc-eyebrow">Prefer To Talk?</span>
     <h2 class="svc-display svc-h2" style="color:var(--navy-dark);">We're Always Happy To Help</h2>
-    <p class="svc-lede" style="margin-left:auto; margin-right:auto;">Every call goes straight to the team &ndash; no call centres, no automated menus. If you'd rather speak to someone directly than fill out the form above, give us a call or drop us an email and we'll get right back to you.</p>
+    <p class="svc-lede" style="margin-left:auto; margin-right:auto;">Every call goes straight to the team - no call centres, no automated menus. If you'd rather speak to someone directly than fill out the form above, give us a call or drop us an email and we'll get right back to you.</p>
     <div class="svc-actions" style="justify-content:center;">
       <a class="btn btn-outline-dark btn-pill-lg" href="{{ site.phoneHref }}">{{ site.phone }}</a>
       <a class="btn btn-outline-dark btn-pill-lg" href="mailto:{{ site.email }}">{{ site.email }}</a>
