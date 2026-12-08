@@ -29,6 +29,7 @@
   "services": [
     { "label": "Installations", "url": "/electrical-services/installations/", "desc": "New builds, renovations and full installations" },
     { "label": "Maintenance", "url": "/electrical-services/electrical-maintenance-services/", "desc": "Reactive repairs and ongoing electrical cover" },
+    { "label": "Electrical Repairs", "url": "/electrical-services/electrical-repairs/", "desc": "Fault finding and repairs for tripping circuits and dead sockets" },
     { "label": "Domestic Electrical", "url": "/electrical-services/domestic/", "desc": "Rewires, fault-finding, extra sockets and upgrades" },
     { "label": "Lighting Installation", "url": "/electrical-services/lighting/", "desc": "LED downlights, dimmers, mood and outdoor lighting" },
     { "label": "Testing & Inspection", "url": "/electrical-services/testing-inspection/", "desc": "Comprehensive electrical testing, EICRs and PAT" },
@@ -36,6 +37,7 @@
     { "label": "Commercial Electrician", "url": "/electrical-services/commercial-electrician/", "desc": "Installations, maintenance and compliance" },
     { "label": "House Rewire", "url": "/electrical-services/house-rewire/", "desc": "Full and partial house rewires, fully certified" },
     { "label": "Fuse Board Upgrades", "url": "/electrical-services/fuse-board-upgrades/", "desc": "Modern dual-RCD or RCBO metal consumer units" },
+    { "label": "Sauna Installation", "url": "/electrical-services/sauna-installation/", "desc": "Supply, isolation and protection for indoor and outdoor saunas" },
     { "label": "EV Chargers", "url": "/electric-vehicle-chargers/", "desc": "MCS-certified home and commercial charge points" },
     { "label": "Solar Panels & Storage", "url": "/solar-panels/", "desc": "Solar PV systems and battery storage" }
   ],
