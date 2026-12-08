@@ -2308,11 +2308,11 @@ body:has(.blog-hero-photo) .site-header.is-scrolled .topbar { background: var(--
 .svc-prose ul.svc-bullets strong { color: var(--navy-dark); }
 
 /* Project case studies — photo gallery inside blog posts */
-.project-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 8px 0 32px; }
+.project-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 24px; margin: 8px 0 56px; }
 .project-gallery figure { margin: 0; }
 .project-gallery figure.is-wide { grid-column: 1 / -1; }
 .project-gallery img { width: 100%; height: auto; display: block; border-radius: var(--radius); box-shadow: var(--shadow-sm); }
-.project-gallery figcaption { font-size: 0.88rem; color: var(--muted); margin-top: 8px; line-height: 1.5; }
+.project-gallery figcaption { font-size: 0.88rem; color: var(--muted); margin-top: 14px; line-height: 1.6; }
 @media (max-width: 640px) { .project-gallery { grid-template-columns: 1fr; } }
 
 /* Two-card variant of the blog grid (homepage Recent Projects) */
